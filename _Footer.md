@@ -1,0 +1,1 @@
+© 2026 Mamadou Bâ Neige — [neigeba.com](https://neigeba.com) · GNU GPL v3 · [Releases](https://github.com/naedioba/Boot_Logo_Generator_3D_Printer/releases) · [Issues](https://github.com/naedioba/Boot_Logo_Generator_3D_Printer/issues)
